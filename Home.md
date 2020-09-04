@@ -1,0 +1,26 @@
+![centeclogo](http://www.centec.tecnico.ulisboa.pt/renew2020/App_Themes/Renew2020/Images/IST_logo.jpg)
+
+# Welcome to the *centec-db* wiki!
+
+This page will keep me sane managing the structure and names on this database.
+
+## HINDCAST
+* ATMOSPHERIC
+  * ERA5 *(ECMWF)*
+  * CFSR *(NOAA/NCEP)*
+  * CFSv2 *(NOAA/NCEP)*
+* WAVE
+  * ERA5
+  * NOPP1 *(NCEP)*
+  * NOPP2 *(NCEP)*
+  * IFREMER
+  * WAVERYS
+
+## FORECAST
+* ATMOSPHERIC
+  * GFS
+  * GEFS
+* WAVE
+  * WW3
+  * WAMICON
+  
