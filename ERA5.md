@@ -19,3 +19,6 @@ ECMWF
 | lon |  -101.8125 , 29.8125 | 469 |
 | time |  hours since 1979-1-1 00:00:00 | - |
 
+### Location
+
+`/media/degas/model/ECMWF/ERA5`
