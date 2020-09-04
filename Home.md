@@ -13,8 +13,8 @@ This page will keep me sane managing the structure and names on this database.
   * ERA5
   * NOPP1 *(NCEP)*
   * NOPP2 *(NCEP)*
-  * IFREMER
-  * WAVERYS
+  * [IFREMER](https://github.com/CENTEC-IST/centec-db/wiki/IFREMER)
+  * [WAVERYS](https://github.com/CENTEC-IST/centec-db/wiki/WAVERYS)
 
 ## FORECAST
 * ATMOSPHERIC
