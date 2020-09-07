@@ -2,7 +2,7 @@
 ## [IFREMER Dataset](https://wwz.ifremer.fr/en/)
 [[https://wwz.ifremer.fr/var/storage/images/_aliases/listitem_thumbnail/medias-ifremer/medias-institut/l-institut/logos/logo-ifremer/1172025-3-fre-FR/Logo-Ifremer.jpg|width=200px]]
 
-**[Thredds Server](http://193.136.153.163/thredds/catalog/IFREMER_collection/catalog.html)**
+**[Thredds Server](http://193.136.153.163/thredds/IFREMER_Catalog.html)**
 
 ### Institution
 [IFREMER](https://wwz.ifremer.fr/en/)
