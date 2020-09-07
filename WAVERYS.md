@@ -29,16 +29,19 @@
 | Spectral moments (-1,0) wave period (Tm-10)        | VTM10    | s
 | Wave period at spectral peak / peak period (Tp)    | VTPK     | s
 
-
 ### Geospatial Coverage:
 
-|:------------ |:----------:|:-----:|
-| Longitude |   90.0 , -77.34375| 596 |
-| lon |  -101.8125 , 29.8125 | 469 |
-    Longitude: -180.0 to 179.8000030517578 degrees_east
-    Latitude: -89.80000305175781 to 89.80000305175781 degrees_north
+| | Start | End | Entries |
+|:------------ |:----------:|:-----:|:-----:|
+| Longitude |  -180.0 | 179.8000030517578 | 1800 |
+| Latitude  |  -89.80000305175781 | 89.80000305175781    | 899 |
 
 ### Time Coverage:
 
-    Start: 1993-01-01T00:00:00Z
-    End: 2019-12-31T21:00:00Z 
+| | Start | End | Step |
+|:------------ |:----------:|:-----:|:-----:|
+| time |  1993-01-01T00:00:00Z  | 2019-12-31T21:00:00Z  | hours |
+
+### Location
+
+`/media/degas/model/WAVERYS/`
