@@ -11,19 +11,20 @@
 
 | Long Name | Short Name | Units |
 |:------------- |:-------------:|-----:|
-| status map                                   | MAPSTA | 1 |
-| peak direction                               | dp    | degree |
-| wave peak frequency                          | fp    | s-1 |
-| significant height of wind and swell waves   | hs    | m |
-| wave mean direction partition 1              | pdir1 | degree |
-| wave mean direction partition 0              | pdir0 | degree |
-| wave mean direction partition 2              | pdir2 | degree |
-| wave significant height partition 0          | phs0  | m |
-| wave significant height partition 1          | phs1  | m |
-| wave significant height partition 2          | phs2  | m |
-| peak period partition 0                      | ptp0  | s |
-| peak period partition 1                      | ptp1  | s |
-| peak period partition 2                      | ptp2  | s |
+| Status map                                   | MAPSTA | 1 |
+| Peak direction                               | dp    | degree |
+| Wave peak frequency                          | fp    | s-1 |
+| Significant height of wind and swell waves   | hs    | m |
+| Wave mean direction partition 1              | pdir1 | degree |
+| Wave mean direction partition 0              | pdir0 | degree |
+| Wave mean direction partition 2              | pdir2 | degree |
+| Wave significant height partition 0          | phs0  | m |
+| Wave significant height partition 1          | phs1  | m |
+| Wave significant height partition 2          | phs2  | m |
+| Peak period partition 0                      | ptp0  | s |
+| Peak period partition 1                      | ptp1  | s |
+| Peak period partition 2                      | ptp2  | s |
+
   
 ### Geospatial Coverage
 
