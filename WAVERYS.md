@@ -30,13 +30,15 @@
 | Wave period at spectral peak / peak period (Tp)    | VTPK     | s
 
 
-GeospatialCoverage:
+### Geospatial Coverage:
 
-    Global
+|:------------ |:----------:|:-----:|
+| Longitude |   90.0 , -77.34375| 596 |
+| lon |  -101.8125 , 29.8125 | 469 |
     Longitude: -180.0 to 179.8000030517578 degrees_east
     Latitude: -89.80000305175781 to 89.80000305175781 degrees_north
 
-TimeCoverage:
+### Time Coverage:
 
     Start: 1993-01-01T00:00:00Z
     End: 2019-12-31T21:00:00Z 
