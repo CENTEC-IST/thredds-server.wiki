@@ -1,3 +1,7 @@
+
+http://193.136.153.163/thredds/WAVERYS_Catalog.html
+
+
 Variables:
 
     Vocabulary [CF-1.0]:
