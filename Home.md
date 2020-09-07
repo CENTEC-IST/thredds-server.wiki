@@ -14,7 +14,7 @@ This page will keep me sane managing the structure and names on this database.
   * NOPP1 *(NCEP)*
   * NOPP2 *(NCEP)*
   * [IFREMER](https://github.com/CENTEC-IST/centec-db/wiki/IFREMER)
-  * [WAVERYS](https://github.com/CENTEC-IST/centec-db/wiki/WAVERYS)
+  * [WAVERYS](https://github.com/CENTEC-IST/centec-db/wiki/WAVERYS) *(CMEMS)*
 
 ## FORECAST
 * ATMOSPHERIC
