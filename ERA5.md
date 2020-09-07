@@ -16,11 +16,18 @@
 | 2 metre temperature           |  2t   |  Kelvin |
 | Mean sea level pressure       |  msl  |  Pascal |
 
-| Name | Scale | Size |
+### Geospatial Coverage:
+
+| | Start | End | Entries |
 |:------------ |:----------:|:-----:|
-| lat |   90.0 , -77.34375| 596 |
-| lon |  -101.8125 , 29.8125 | 469 |
-| time |  hours since 1979-1-1 00:00:00 | - |
+| Longitude |  -101.8125 | 29.8125 | 468 |
+| Latitude  |  -77.34375 | 90.0    | 595 |
+
+### Time Coverage:
+
+| | Start | End |
+|:------------ |:----------:|:-----:|
+| time |  1979-01-01T00:00:00Z  | 2020-08-27T21:00:00Z  |
 
 ### Location
 
