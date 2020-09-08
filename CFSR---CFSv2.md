@@ -36,3 +36,4 @@
 ### Location
 
 `/media/monet/public/model/hindcast/NCEP/atmos/CFSR/`
+`/media/monet/public/model/hindcast/NCEP/atmos/CFSv2/`
