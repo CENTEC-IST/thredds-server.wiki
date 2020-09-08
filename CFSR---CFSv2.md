@@ -8,10 +8,17 @@
 [NCAR](https://ncar.ucar.edu/)
 
 ### Variables
-
 | Long Name | Short Name | Units |
 |:------------- |:-------------:|-----:|
-|                                   |  |  |
+|Ice Cover                | ICEC_surface          |  Proportion|
+|Potential Temperature    | POT_5mbelowsealevel   |  K       |
+|Pressure Reduced to MSL  | PRMSL_meansealevel    |  Pa      |
+|Specific Humidity        | SPFH_2maboveground    |  kg/kg   |
+|Temperature              | TMP_2maboveground     |  K       |
+|U-Component of Wind      | UGRD_10maboveground   |  m/s     |
+|V-Component of Wind      | VGRD_10maboveground   |  m/s     |
+|Geopotential Height      | HGT_850mb             |  m       |
+
   
 ### Geospatial Coverage
 
