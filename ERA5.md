@@ -10,10 +10,10 @@
 
 | Long Name | Short Name | Units |
 |:------------- |:-------------:|-----:|
-| 10 metre U wind component     |  10u  | m s**-1 |
-| 10 metre V wind component     |  10v  | m s**-1 |
-| 2 metre dewpoint temperature  |  2d   |  Kelvin |
-| 2 metre temperature           |  2t   |  Kelvin |
+| 10 metre U wind component     |  uwnd  | m s**-1 |
+| 10 metre V wind component     |  vwnd | m s**-1 |
+| 2 metre dewpoint temperature  |  dewp   |  Kelvin |
+| 2 metre temperature           |  atmp   |  Kelvin |
 | Mean sea level pressure       |  msl  |  Pascal |
 
 ### Geospatial Coverage:
