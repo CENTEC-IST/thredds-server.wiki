@@ -7,37 +7,36 @@
 ### Institution
 [IFREMER](https://wwz.ifremer.fr/en/)
 
-### Variables
+### Variables                                                   
 
-| Long Name | Short Name | Units |
-|:------------- |:-------------:|-----:|
-| Status map                                   | MAPSTA | 1 |
-| Peak direction                               | dp    | degree |
-| Wave peak frequency                          | fp    | s-1 |
-| Significant height of wind and swell waves   | hs    | m |
-| Wave mean direction partition 1              | pdir1 | degree |
-| Wave mean direction partition 0              | pdir0 | degree |
-| Wave mean direction partition 2              | pdir2 | degree |
-| Wave significant height partition 0          | phs0  | m |
-| Wave significant height partition 1          | phs1  | m |
-| Wave significant height partition 2          | phs2  | m |
-| Peak period partition 0                      | ptp0  | s |
-| Peak period partition 1                      | ptp1  | s |
-| Peak period partition 2                      | ptp2  | s |
+|          | Long Name                                    | Units    | 
+| :------: | :------------------------------------------: | :------: |
+| MAPSTA   | status map                                   | 1        | 
+| dp       | peak direction                               | degree   | 
+| fp       | wave peak frequency                          | s-1      | 
+| hs       | significant height of wind and swell waves   | m        | 
+| pdir0    | wave mean direction partition 0              | degree   | 
+| pdir1    | wave mean direction partition 1              | degree   | 
+| pdir2    | wave mean direction partition 2              | degree   | 
+| phs0     | wave significant height partition 0          | m        | 
+| phs1     | wave significant height partition 1          | m        | 
+| phs2     | wave significant height partition 2          | m        | 
+| ptp0     | peak period partition 0                      | s        | 
+| ptp1     | peak period partition 1                      | s        | 
+| ptp2     | peak period partition 2                      | s        | 
 
-  
 ### Geospatial Coverage
 
-| | Start | End | Entries |
-|:------------ |:----------:|:-----:|:-----:|
-| Longitude |  -102.0 | 30.0 | 265 |
-| Latitude  |  -77.5  | 80.0 | 316 |
+|             | Start    | End    | Entries   | 
+| :---------: | :------: | :----: | :-------: |
+| latitude    | -77.5    | 80.0   | 316       | 
+| longitude   | -102.0   | 30.0   | 265       | 
 
 ### Time Coverage
 
-| | Start | End | Step |
-|:------------ |:----------:|:-----:|:-----:|
-| time |  1990-01-01T00:00:00Z  | 2020-05-31T21:00:00Z | days |
+|        | Start                 | End                   | Units   | 
+| :----: | :-------------------: | :-------------------: | :-----: |
+| time   | 1990-01-01T00:00:00   | 2020-05-31T21:00:00   | days    | 
 
 ### Location
 
