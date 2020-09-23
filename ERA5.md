@@ -6,28 +6,28 @@
 ### Institution
 [ECMWF](https://www.ecmwf.int/)
 
-### Variables
+### Variables                                                     
 
-| Long Name | Short Name | Units |
-|:------------- |:-------------:|-----:|
-| 10 metre U wind component     |  uwnd  | m s**-1 |
-| 10 metre V wind component     |  vwnd | m s**-1 |
-| 2 metre dewpoint temperature  |  dewp   |  Kelvin |
-| 2 metre temperature           |  atmp   |  Kelvin |
-| Mean sea level pressure       |  msl  |  Pascal |
+|        | Long Name                      | Units     | 
+| :----: | :----------------------------: | :-------: |
+| atmp   | 2 metre temperature            | K         | 
+| dewp   | 2 metre dewpoint temperature   | K         | 
+| msl    | Mean sea level pressure        | Pa        | 
+| uwnd   | 10 metre U wind component      | m s**-1   | 
+| vwnd   | 10 metre V wind component      | m s**-1   | 
 
-### Geospatial Coverage:
+### Geospatial Coverage
 
-| | Start | End | Entries |
-|:------------ |:----------:|:-----:|:-----:|
-| Longitude |  -101.8125 | 29.8125 | 468 |
-| Latitude  |  -77.34375 | 90.0    | 595 |
+|       | Start       | End         | Entries   | 
+| :---: | :---------: | :---------: | :-------: |
+| lat   | 90.0        | -77.34375   | 596       | 
+| lon   | -101.8125   | 29.8125     | 469       | 
 
-### Time Coverage:
+### Time Coverage
 
-| | Start | End | Step |
-|:------------ |:----------:|:-----:|:-----:|
-| time |  1979-01-01T00:00:00Z  | TODAY | hours |
+|        | Start                 | End                   | Units   | 
+| :----: | :-------------------: | :-------------------: | :-----: |
+| time   | 1979-01-01T00:00:00   | 2020-08-31T23:00:00   | hours   |
 
 ### Location
 
