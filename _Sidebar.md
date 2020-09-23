@@ -2,7 +2,8 @@
 ## HINDCAST
 * ATMOSPHERIC
   * [ERA5](https://github.com/CENTEC-IST/centec-db/wiki/ERA5) *(ECMWF)*
-  * [CFSR/CFSv2](https://github.com/CENTEC-IST/centec-db/wiki/CFSv2) *(NCAR)*
+  * [CFSR](https://github.com/CENTEC-IST/centec-db/wiki/CFSR) *(NCAR)*
+  * [CFSv2](https://github.com/CENTEC-IST/centec-db/wiki/CFSv2) *(NCAR)*
 * WAVE
   * NOPP1 *(NOAA)*
   * [NOPP2](https://github.com/CENTEC-IST/centec-db/wiki/WW3-ST2-(nopp-phase2)) *(NOAA)*
