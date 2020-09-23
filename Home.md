@@ -9,9 +9,8 @@ This page will keep me sane managing the structure and names on this database.
   * [ERA5](https://github.com/CENTEC-IST/centec-db/wiki/ERA5) *(ECMWF)*
   * [CFSR/CFSv2](https://github.com/CENTEC-IST/centec-db/wiki/CFSR---CFSv2) *(NCAR)*
 * WAVE
-  * ERA5
-  * NOPP1 *(NCEP)*
-  * NOPP2 *(NCEP)*
+  * NOPP1 *(NOAA)*
+  * [NOPP2](https://github.com/CENTEC-IST/centec-db/wiki/WW3-ST2-(nopp-phase2)) *(NOAA)*
   * [IFREMER](https://github.com/CENTEC-IST/centec-db/wiki/IFREMER)
   * [WAVERYS](https://github.com/CENTEC-IST/centec-db/wiki/WAVERYS) *(CMEMS)*
 
