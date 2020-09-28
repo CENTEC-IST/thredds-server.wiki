@@ -1,5 +1,5 @@
 ## [WAVERYS Dataset](http://waveworkshop.org/16thWaves/Presentations/R2%20WAVERYS_Melbourne_2019.pdf)
-[[https://catalogue.nextgeoss.eu/uploads/group/2019-11-22-102932.295228cmems.png|height=160px]]
+[[https://pbs.twimg.com/profile_images/1163462717975486464/aN7feAME.jpg|height=160px]]
 
 **[Thredds Server](http://193.136.153.163/thredds/WAVERYS_Catalog.html)**
 
