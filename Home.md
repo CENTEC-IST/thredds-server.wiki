@@ -11,7 +11,7 @@ This page will keep me sane managing the structure and names on this database.
   * [CFSv2](https://github.com/CENTEC-IST/centec-db/wiki/CFSv2) *(NCAR)*
 * WAVE
   * [NOPP1](https://github.com/CENTEC-IST/centec-db/wiki/WW3-ST2-(nopp-phase1)) *(NOAA)*
-  * [NOPP2](https://github.com/CENTEC-IST/centec-db/wiki/WW3-ST2-(nopp-phase2)) *(NOAA)*
+  * [NOPP2](https://github.com/CENTEC-IST/centec-db/wiki/WW3-ST4-(nopp-phase2)) *(NOAA)*
   * [IFREMER](https://github.com/CENTEC-IST/centec-db/wiki/IFREMER)
   * [WAVERYS](https://github.com/CENTEC-IST/centec-db/wiki/WAVERYS) *(CMEMS)*
 
