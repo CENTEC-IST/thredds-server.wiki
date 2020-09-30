@@ -31,3 +31,7 @@ Used wind forcing from CFSR (Saha et al, 2010)
 |:------------ |:----------:|:-----:|:-----:|
 | date |  1979-01-01T00:00:00Z  | 2009-12-31T00:00:00Z | days |
 
+
+### Location
+
+`/media/monet/public/model/hindcast/NCEP/wave/nopp-phase2/netcdf/`
