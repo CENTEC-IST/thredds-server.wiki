@@ -48,4 +48,4 @@ partition - variable size
 
 ### Location
 
-`/media/monet/public/model/hindcast/NCEP/wave/nopp-phase2`
+`/media/monet/public/model/hindcast/NCEP/wave/nopp-phase2/netcdf/`
