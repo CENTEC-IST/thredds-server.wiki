@@ -15,7 +15,7 @@
   * GFS
   * GEFS
 * WAVE
-  * WW3
+  * [WW3](https://github.com/CENTEC-IST/centec-db/wiki/WW3-Forecast)  *(NOAA)*
   * WAMICON
 
 ## [Buoys](https://github.com/CENTEC-IST/centec-db/wiki/Buoys)
