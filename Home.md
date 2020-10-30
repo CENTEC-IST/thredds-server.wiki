@@ -4,6 +4,7 @@
 
 This page will keep me sane managing the structure and names on this database.
 
+
 ## HINDCAST
 * ATMOSPHERIC
   * [ERA5](https://github.com/CENTEC-IST/centec-db/wiki/ERA5) *(ECMWF)*
@@ -17,11 +18,10 @@ This page will keep me sane managing the structure and names on this database.
 
 ## FORECAST
 * ATMOSPHERIC
-  * GFS
+  * [GFS](https://github.com/CENTEC-IST/centec-db/wiki/GFS-Forecast) *(NOAA)*
   * GEFS
 * WAVE
-  * WW3
+  * [WW3](https://github.com/CENTEC-IST/centec-db/wiki/WW3-Forecast) *(NOAA)*
   * WAMICON
-  
 
 ## [Buoys](https://github.com/CENTEC-IST/centec-db/wiki/Buoys)
