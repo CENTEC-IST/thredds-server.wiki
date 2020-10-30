@@ -12,10 +12,10 @@
 
 ## FORECAST
 * ATMOSPHERIC
-  * GFS
+  * [GFS](https://github.com/CENTEC-IST/centec-db/wiki/GFS-Forecast) *(NOAA)*
   * GEFS
 * WAVE
-  * [WW3](https://github.com/CENTEC-IST/centec-db/wiki/WW3-Forecast)  *(NOAA)*
+  * [WW3](https://github.com/CENTEC-IST/centec-db/wiki/WW3-Forecast) *(NOAA)*
   * WAMICON
 
 ## [Buoys](https://github.com/CENTEC-IST/centec-db/wiki/Buoys)
